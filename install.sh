@@ -2,10 +2,23 @@
 set -eu
 
 if ! command -v rofi >/dev/null 2>&1 || ! command -v fastfetch >/dev/null 2>&1; then
-    sudo apt-get update
-    sudo apt-get install -y rofi fastfetch
+    if command -v apt-get >/dev/null 2>&1; then
+        sudo apt-get update
+        sudo apt-get install -y rofi fastfetch
+    elif command -v pacman >/dev/null 2>&1; then
+        sudo pacman -S --needed rofi fastfetch
+    elif command -v dnf >/dev/null 2>&1; then
+        sudo dnf install -y rofi fastfetch
+    elif command -v zypper >/dev/null 2>&1; then
+        sudo zypper install -y rofi fastfetch
+    elif command -v apk >/dev/null 2>&1; then
+        sudo apk add rofi fastfetch
+    else
+        echo "Couldn't identify a supported package manager."
+        echo "Install Rofi and Fastfetch manually, then run this installer again."
+        exit 1
+    fi
 fi
-
 
 repo_dir="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
 
