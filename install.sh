@@ -28,7 +28,7 @@ mkdir -p "$HOME/Pictures/Wallpapers"
 
 cp "$repo_dir/coffee.rasi" "$HOME/.config/rofi/themes/coffee.rasi"
 cp "$repo_dir/config.jsonc" "$HOME/.config/fastfetch/config.jsonc"
-cp "$repo_dir/wp13196799-lofi-coffee-4k-wallpapers.png" \
+cp "$repo_dir/coffee.png" \
    "$HOME/Pictures/Wallpapers/coffee.png"
 
 echo "Rofi and Fastfetch configs installed."
