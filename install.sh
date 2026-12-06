@@ -31,5 +31,16 @@ cp "$repo_dir/config.jsonc" "$HOME/.config/fastfetch/config.jsonc"
 cp "$repo_dir/coffee.png" \
    "$HOME/Pictures/Wallpapers/coffee.png"
 
+cp "$repo_dir/config.jsonc" "$HOME/.config/fastfetch/config.jsonc"
+
+rofi_config="$HOME/.config/rofi/config.rasi"
+theme_line='@theme "themes/coffee.rasi"'
+
+touch "$rofi_config"
+if ! grep -Fqx "$theme_line" "$rofi_config"; then
+    printf '\n%s\n' "$theme_line" >> "$rofi_config"
+fi
+
+
 echo "Rofi and Fastfetch configs installed."
 echo "Wallpaper copied to ~/Pictures/Wallpapers/coffee.png"
