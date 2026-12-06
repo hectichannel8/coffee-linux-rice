@@ -1,6 +1,12 @@
 #!/usr/bin/env bash
 set -eu
 
+if ! command -v rofi >/dev/null 2>&1 || ! command -v fastfetch >/dev/null 2>&1; then
+    sudo apt-get update
+    sudo apt-get install -y rofi fastfetch
+fi
+
+
 repo_dir="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
 
 mkdir -p "$HOME/.config/rofi/themes"
