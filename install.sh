@@ -26,9 +26,11 @@ mkdir -p "$HOME/.config/rofi/themes"
 mkdir -p "$HOME/.config/fastfetch"
 mkdir -p "$HOME/Pictures/Wallpapers"
 
+
 cp "$HOME/.config/fastfetch/config.jsonc" "$HOME/.config/fastfetch/config.jsonc.old"
 cp "$repo_dir/coffee.rasi" "$HOME/.config/rofi/themes/coffee.rasi"
 cp "$repo_dir/config.jsonc" "$HOME/.config/fastfetch/config.jsonc"
+cp "$repo_dir/logo.txt" "$HOME/.config/fastfetch/"
 cp "$repo_dir/coffee.png" \
    "$HOME/Pictures/Wallpapers/coffee.png"
 
