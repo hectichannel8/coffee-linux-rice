@@ -1,7 +1,7 @@
 # Coffee Linux Rice
 
 My Rofi theme, Fastfetch config, Polybar config, and wallpaper.
-Polybar only works on x11
+\n Polybar only works on x11
 
 ## Install
 
