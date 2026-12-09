@@ -13,3 +13,5 @@ Clone the repo, then run:
     sh install.sh
 
 The installer copies the Rofi theme, Fastfetch config,Polybar config, and wallpaper into their folders. Rofi, Fastfetch and polybar should install if they aren't already. Select the wallpaper in your desktop's wallpaper settings.
+
+![Alt text](/coffee-rice/screenshots/Rofi.png?raw=true)
